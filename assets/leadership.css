@@ -1,0 +1,32 @@
+/* Leadership page photo styles. Change image files in assets/images/leadership/. */
+.leader-photo {
+    width: 112px;
+    height: 112px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    flex: 0 0 112px;
+}
+.staff-photo-section {
+    margin-top: 24px;
+    text-align: center;
+}
+.staff-figure {
+    margin: 22px auto 0;
+    max-width: 850px;
+}
+.staff-figure img {
+    display: block;
+    width: 100%;
+    max-height: 520px;
+    object-fit: cover;
+    border-radius: 14px;
+}
+.staff-figure figcaption {
+    margin-top: 10px;
+    color: #5b6470;
+    font-size: .95rem;
+}
+@media (max-width: 600px) {
+    .leader-photo { width: 88px; height: 88px; flex-basis: 88px; }
+}
